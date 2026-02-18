@@ -1,0 +1,420 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+body::selection{
+    background-color: red;
+}
+.anchor{
+  color: darkgray;
+  text-decoration: none;
+}
+.anchor {
+  color: black;
+  text-decoration: none;
+}
+
+.header{
+    width: 100%;
+    height: 150px;
+    padding-top: 50px;
+    /* border: 2px,solid; */
+    background-color: white;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.child{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+.menu-icon{
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#menu-toggle{
+    display: none;
+}
+.child a{
+  text-decoration: none;
+  color: black;
+}
+@media (max-width: 768px){
+
+    .menu-icon{
+        display: block;
+        position: absolute;
+        right: 20px;
+        top: 60px;
+    }
+
+    .child{
+        display: none;
+        flex-direction: column;
+        color: white;
+        background: black;
+        position: absolute;
+        top: 120px;
+        width: 400px;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    #menu-toggle:checked + .menu-icon + .child{
+        display: flex;
+    }
+    .child a{
+        text-decoration: none;
+        color: white;
+    }
+    .bi-search,
+    .bi-cart2{
+        display: none;
+    }
+    .header{
+        width: 100%;
+    }
+}
+/* hover */
+.child :hover{
+ color:red;
+}
+
+
+/* dropdown */
+.nav-item {
+  position: relative;
+  cursor: pointer;
+  /* font-weight: 600; */
+}
+.dropdown {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  /* width: 220px; */
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 6px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+.dropdown a {
+  display: block;
+  color: #777;
+  padding: 8px 0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.dropdown a:hover {
+    color: white;
+  background-color: red;
+}
+.nav-item:hover .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.nav-item:hover {
+  color: red;
+}
+.nav-item1 {
+  position: relative;
+  cursor: pointer;
+  /* font-weight: 600; */
+}
+.dropdown1 {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  /* width: 220px; */
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 6px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+.dropdown1 a {
+  display: block;
+  color: #777;
+  padding: 8px 0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.dropdown1 a:hover {
+    color: white;
+  background-color: red;
+}
+.nav-item1:hover .dropdown1 {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.nav-item1:hover {
+  color: red;
+}
+
+
+.footer{
+    color: #ebe9eb;
+    padding: 30px;
+    padding-top: 60px;
+    margin-top: 20px;
+    background-color: black;
+    /* height: 400px; */
+}
+.container8{
+    display: flex;
+    justify-content: space-between;
+}
+.method{
+    width: 230px;
+}
+.method1{
+    width: 300px;
+}
+.payment{
+    display: flex;
+    gap: 15px;
+}
+@media (max-width: 768px) {
+  .container8 {
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .method,
+  .method1 {
+    width: 45%;
+  }
+
+  .payment {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .container8 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .method,
+  .method1 {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .payment {
+    gap: 10px;
+  }
+}
+
+.container1{
+    height: 120px;
+    background-color: #ebe9eb;
+}
+.shop{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+.container1-1{
+    display: flex;
+    gap: 20px;
+}
+.container1-1 a{
+   text-decoration: none;
+   cursor: pointer;
+}
+/* Tablet */
+@media (max-width: 992px) {
+  .shop{
+    padding: 30px 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .container1{
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .shop{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 15px;
+  }
+
+  .container1-1{
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .container1-1 a,
+  .container1-1 b{
+    font-size: 14px;
+  }
+}
+
+.container2{
+  padding: 20px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.sale1{
+  width: 300px;
+}
+.sale3{
+  width: 400px;
+}
+
+@media (max-width: 992px) {
+  .container2{
+    gap: 25px;
+    justify-content: center;
+  }
+
+  .sale1,
+  .sale2,
+  .sale3{
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .sale2 img:first-child{
+    width: 100%;
+    height: auto;
+  }
+  .container2{
+    flex-direction: column;
+  }
+
+  .sale2{ order: 1; }
+  .sale3{ order: 2; }
+  .sale1{ order: 3; }
+}
+@media (max-width: 576px) {
+  .container2{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sale1,
+  .sale2,
+  .sale3{
+    width: 100%;
+  }
+
+  .sale2 img:first-child{
+    width: 100%;
+    height: auto;
+  }
+
+  .sale2 img:last-child{
+    width: 60px;
+    height: auto;
+  }
+
+  .sale3 span{
+    margin-left: 20px !important;
+    display: inline-block;
+    margin-top: 10px;
+  }
+  .container2{
+    flex-direction: column;
+  }
+
+  .sale2{ order: 1; }
+  .sale3{ order: 2; }
+  .sale1{ order: 3; }
+}
+
+.container3{
+  margin-left: 400px;
+}
+.girl{
+    width: 250px;
+}
+.girls{
+    /* width:1100px; */
+    /* padding-left: 40px; */
+    padding-top: 40px;
+    display: flex;
+    gap: 30px;
+}
+@media (max-width: 992px) {
+  .container3{
+    margin-left: 0;
+    padding: 0 20px;
+  }
+
+  .girls{
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .container3{
+    margin-left: 0;
+    padding: 0 15px;
+    text-align: center;
+  }
+
+  .girls{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .girl{
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+.hover {
+  position: relative;
+  /* width: 380px; */
+  overflow: hidden;
+}
+.hover img {
+  width: 100%;
+  display: block;
+  transition: opacity 0.5s ease;
+}
+/* second image on top */
+.hover .hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+/* on hover */
+.hover11:hover .hover-img11 {
+  opacity: 1;
+}
+.hover13:hover .hover-img13 {
+  opacity: 1;
+}
+a{
+  text-decoration: none;
+}
+
